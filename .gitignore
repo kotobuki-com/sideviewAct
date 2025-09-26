@@ -1,0 +1,19 @@
+# OSごみ
+.DS_Store
+Thumbs.db
+
+# ビルド・配布物・一時
+/build/
+/output/
+/bin/
+/cache/
+*.zip
+*.exe
+*.dmg
+*.apk
+*.ipa
+*.tmp
+*.log
+
+# GameMakerのエクスポート（スナップショット）
+*.yyz
